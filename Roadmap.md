@@ -1,0 +1,11 @@
+# Reststop 2.0
+
+* Composable plugins: A single plugin can add JAX-RS, JAX-WS, Servlet or any other combination of features.
+* pom.xml change tracking: Detect and re-parse dependency graph on redeploy
+* Move AssetFilter into plugin
+* Make configuration sources pluggable
+
+# Plugins
+
+* reststop-smack-plugin: Front end resource minification. SAAS, Less, etc
+* deploy-plugin-plugin:  
