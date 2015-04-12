@@ -5,6 +5,7 @@
 * pom.xml change tracking: Detect and re-parse dependency graph on redeploy
 * Move AssetFilter into plugin
 * Make configuration sources pluggable
+* Detect pom.xml changes on redeploy
 
 # Plugins
 
