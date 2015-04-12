@@ -9,4 +9,4 @@
 # Plugins
 
 * reststop-smack-plugin: Front end resource minification. SAAS, Less, etc
-* deploy-plugin-plugin: API, UI and services for downloading, installing, updating plugins from a Maven repo given GAV 
+* reststop-deploy-plugin: API, UI and services for downloading, installing, updating plugins from a Maven repo given GAV 
