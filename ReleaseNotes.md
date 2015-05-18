@@ -1,6 +1,6 @@
 
 1.11
-* reststop:create, reststop:create-plugin is functionally improved, and the generated project made more realistic
+* reststop:create, reststop:create-plugin are functionally improved, and the generated project made more realistic
 * Circular plugin dependencies (unresolvable start orders) are now detected and reported
 * "/"-redirects for directory assets now works with both file: and jar: URL resources.
 * A global configuration file is now required
