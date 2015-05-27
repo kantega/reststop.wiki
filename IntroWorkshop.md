@@ -8,7 +8,9 @@
 * Reload
 * Discovering the structure
   * webapp/pom.xml `<plugins>..</plugins>`
-* Create an API plugin
+* Create an API plugin: cd plugins; mvn reststop:create-plugin
+  * Name: api
+  * What did reststop:create-plugin create?
 * Define a service interface in the API plugin
 * Export a service (service implementor plugin)
   * Plugin `<dependency>` needs to have `<scope>provided</scope>`
