@@ -17,9 +17,10 @@
 * Import a service (service consumer plugin)
 * Configure a plugin
 * Create a UI plugin
-  * Add AngularJS WebJar `<dependency></dependency>`
-
-  * Add custom Javascript in src/main/resources/assets/mypluginhttp://
+  * Create IndexServlet for serving index.html
+  * Add Bootstrap WebJar `<dependency></dependency>`
+  * Add custom Javascript in src/main/resources/assets/
+  * Add `<script>` and `<style>`tags for Bootstrap and JS 
 * Visit http://localhost:8080/dev
   * What features exists?
   * What can this console be used for?
