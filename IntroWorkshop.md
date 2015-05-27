@@ -1,5 +1,7 @@
 # Introduction to Reststop
 
+Presentation
+
 * mvn -U org.kantega.reststop:reststop-maven-plugin:RELEASE:create
 * http://localhost:8080/helloworld
 * Edit HelloWorldServlet.java
@@ -24,3 +26,5 @@
 * Visit http://localhost:8080/dev
   * What features exists?
   * What can this console be used for?
+
+Experiences, summary, discussion.
