@@ -12,5 +12,5 @@
 * Import a service (service consumer plugin)
 * Configure a plugin
 * Visit http://localhost:8080/dev
-** What features exists?
-** What can this console be used for?
+  * What features exists?
+  * What can this console be used for?
