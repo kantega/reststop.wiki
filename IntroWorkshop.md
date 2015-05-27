@@ -5,7 +5,9 @@
 * Edit HelloWorldServlet.java
 * Reload the page
 * Add compile error to HelloWorldServlet
+* Reload
 * Discovering the structure
+  * webapp/pom.xml `<plugins>..</plugins>`
 * Create an API plugin
 * Define a service interface
 * Export a service (service implementor plugin)
