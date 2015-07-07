@@ -1,5 +1,5 @@
 1.12
-* Added Maven 3.3.1+ support for maven plugin
+* Added Maven 3.3.1+ support for maven plugin [#7](../issues/7)
 * Added ability to use system properties directly instead of init parameteres for configuration [#11](../issues/11) 
 * reststop:create adds an api plugin, which should always be used for abstractions between plugins
 * Improved documentation [#9](../issues/9)
