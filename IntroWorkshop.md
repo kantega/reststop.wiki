@@ -1,8 +1,9 @@
 ## Create an Reststop applikasjon
 
-`mvn -U org.kantega.reststop:reststop-maven-plugin:RELEASE:create`
+* Create an initial project using:
+  * `mvn -U org.kantega.reststop:reststop-maven-plugin:RELEASE:create`
 
-Goto [http://localhost:8080/helloworld](http://localhost:8080/helloworld)
+* Goto [http://localhost:8080/helloworld](http://localhost:8080/helloworld)
 
 ## Look ma, no restarts!
 
