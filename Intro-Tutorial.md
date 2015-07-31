@@ -1,3 +1,5 @@
+A great way to get introduced to Reststop is to work through this tutorial, which walks you through the creation of an Reststop based web app. The app implements a simple REST UserService with an front-end.
+
 ## Create an Reststop applikasjon
 
 * Create an initial project using:
