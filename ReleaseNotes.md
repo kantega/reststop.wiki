@@ -1,3 +1,9 @@
+1.13
+* Maven plugin: Support reading RPM version and release number from properties when creating an RPM distro
+* Maven plugin now has two plugin lists, <plugins> and <basePlugins>. Allows having a common list of plugins in a parent pom.xml
+* Support for injection of Collection<T> with all available services of type T
+* Support for exporting a Collection<T>
+
 1.12
 * Added Maven 3.3.1+ support for maven plugin [#7](../issues/7)
 * Added ability to use system properties directly instead of init parameteres for configuration [#11](../issues/11) 
