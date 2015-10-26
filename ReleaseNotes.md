@@ -1,5 +1,5 @@
 2.0
-* See [Migrating to Reststop 2.0]
+* See [Migrating to Reststop 2](Migrating to Reststop 2)
 
 1.13
 * Maven plugin: Support reading RPM version and release number from properties when creating an RPM distro
