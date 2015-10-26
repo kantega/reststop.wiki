@@ -1,3 +1,6 @@
+2.0
+* See [Migrating to Reststop 2.0]
+
 1.13
 * Maven plugin: Support reading RPM version and release number from properties when creating an RPM distro
 * Maven plugin now has two plugin lists, <plugins> and <basePlugins>. Allows having a common list of plugins in a parent pom.xml
