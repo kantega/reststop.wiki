@@ -1,4 +1,4 @@
-Example plugin using V2 API
+Plugin using V2 API
 
     @Plugin
     public class HelloworldJaxRsPlugin  {
