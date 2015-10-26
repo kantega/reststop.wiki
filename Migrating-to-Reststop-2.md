@@ -1,3 +1,21 @@
+The primary driver behind the changes in Reststop 2 was to remove the need of plugins to extend DefaultReststopPlugin.
+
+In Reststop 2.0, plugins are instead annotated with @Plugin. They typically do not extend any base class.
+
+Where you in Reststop 1.x would addSomethingOfTypeX(..), in Reststop 2 you instead @Export a field of TypeX. This removed the need to extend and maintain a parent plugin class. It also allows Reststop to statically determine service dependencies between plugins and start them in the correct dependency order.
+
+New in Reststop 2 is that your plugin constructor may now inject Collection<T>. Similarly, you may @Export a Collection<T> (useful in cases where the actual number of exported instances must be determined at runtime.
+
+When upgrading you plugins you need to be aware of the following changes:
+
+* The interface ReststopPlugin and the class DefaultReststopPlugin have been removed
+* Uses of DefaultReststopPlugin.addServletFilter(..) to expose a Filter should be replaced by an @Export'ed field of type Filter
+* The Reststop interface methods createServletFilter, createFilter, createServletConfig, createFilterConfig and newFilterChain should be replaced with similar methods found in new interface ServletBuilder.
+* DefaultReststopPlugin.addPluginListener should be replaced with an @Export of fields of type PluginListener.
+* The remaining methods non-servlet related methods from Reststop were only used by the development plugin of Reststop have been folded into core. 
+
+
+
 Plugin using V2 API
 
     import org.kantega.reststop.api.Export;
@@ -51,4 +69,3 @@ V2 API:
                     .build();
         }
     }
-
