@@ -1,6 +1,6 @@
 The primary driver behind the changes in Reststop 2 was to remove the need of plugins to extend DefaultReststopPlugin.
 
-In Reststop 2.0, plugins are instead annotated with @Plugin. They typically do not extend any base class.
+In Reststop 2.0, plugins are instead annotated with @Plugin. They do not need to and will typically not extend any base class.
 
 Where you in Reststop 1.x would addSomethingOfTypeX(..), in Reststop 2 you instead @Export a field of TypeX. This removed the need to extend and maintain a parent plugin class. It also allows Reststop to statically determine service dependencies between plugins and start them in the correct dependency order.
 
