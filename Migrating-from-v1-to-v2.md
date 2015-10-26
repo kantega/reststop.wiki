@@ -23,7 +23,9 @@ Plugin using V2 API
     }
 
 
-Plugin using V1 API:
+## Migrate Plugin using DefaultJaxRsPlugin
+
+V1 API:
 
     public class RestPlugin extends DefaultJaxRsPlugin {
     
@@ -33,7 +35,7 @@ Plugin using V1 API:
         }
     }
 
-Migrated to V2 API:
+V2 API:
 
     @Plugin
     public class RestPlugin  {
