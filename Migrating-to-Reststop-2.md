@@ -4,7 +4,7 @@ In Reststop 2.0, plugins are instead annotated with @Plugin. They do not need to
 
 Where you in Reststop 1.x would addSomethingOfTypeX(..), in Reststop 2 you instead @Export a field of TypeX. This removed the need to extend and maintain a parent plugin class. It also allows Reststop to statically determine service dependencies between plugins and start them in the correct dependency order.
 
-New in Reststop 2 is that your plugin constructor may now inject Collection<T>. Similarly, you may @Export a Collection<T> (useful in cases where the actual number of exported instances must be determined at runtime.
+New in Reststop 2 is that your plugin constructor may now inject Collection&lt;T&gt;. Similarly, you may @Export a Collection&lt;T&gt; (useful in cases where the actual number of exported instances must be determined at runtime.
 
 When upgrading you plugins you need to be aware of the following changes:
 
