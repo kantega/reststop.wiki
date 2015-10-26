@@ -10,6 +10,8 @@ This removed the need to extend and maintain a parent plugin class. It also allo
 
 New in Reststop 2 is that your plugin constructor may now inject Collection&lt;T&gt;. Similarly, you may @Export a Collection&lt;T&gt; (useful in cases where the actual number of exported instances must be determined at runtime.
 
+With the removal of DefaultReststopPlugin and its constructor, we also removed the ability to inject configuration to @Config annotated fields. @Config is now injected using plugin constructor injection.
+
 ## How do I migrate my plugins to Reststop 2?
 When upgrading you plugins you need to be aware of the following changes:
 
@@ -18,6 +20,7 @@ When upgrading you plugins you need to be aware of the following changes:
 * The Reststop interface methods createServletFilter, createFilter, createServletConfig, createFilterConfig and newFilterChain should be replaced with similar methods found in new interface ServletBuilder.
 * DefaultReststopPlugin.addPluginListener should be replaced with an @Export of fields of type PluginListener.
 * The remaining methods non-servlet related methods from Reststop were only used by the development plugin of Reststop have been folded into core. 
+* Any @Config annotated fields must be replaced with @Config annotated constructor parameters
 
 
 
