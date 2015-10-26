@@ -23,7 +23,7 @@ Plugin using V2 API
     }
 
 
-## Migrate Plugin using DefaultJaxRsPlugin
+## Plugin using DefaultJaxRsPlugin
 
 V1 API:
 
