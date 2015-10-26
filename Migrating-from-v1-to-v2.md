@@ -21,3 +21,32 @@ Plugin using V2 API
                     .build();
         }
     }
+
+
+Plugin using V1 API:
+
+    public class RestPlugin extends DefaultJaxRsPlugin {
+    
+        public RestPlugin(BlogDao blogDao, BlogPostDao blogPostDao, BlogPostCommentDao blogPostCommentDao, 
+             MetricRegistry metricRegistry) {
+            addJaxRsSingletonResource(new BlogsResource(blogDao, blogPostDao, blogPostCommentDao, metricRegistry));
+        }
+    }
+
+Migrated to V2 API:
+
+    @Plugin
+    public class RestPlugin  {
+
+        @Export
+        private final Application metricsApp;
+
+        public RestPlugin(BlogDao blogDao, BlogPostDao blogPostDao, BlogPostCommentDao blogPostCommentDao, 
+                 MetricRegistry metricRegistry, ApplicationBuilder applicationBuilder) {
+
+            metricsApp = applicationBuilder.application()
+                    .singleton(new BlogsResource(blogDao, blogPostDao, blogPostCommentDao, metricRegistry))
+                    .build();
+        }
+    }
+
