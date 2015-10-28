@@ -21,7 +21,8 @@ When upgrading you plugins you need to be aware of the following changes:
 * DefaultReststopPlugin.addPluginListener should be replaced with an @Export of fields of type PluginListener.
 * The remaining methods non-servlet related methods from Reststop were only used by the development plugin of Reststop have been folded into core. 
 * Any @Config annotated fields must be replaced with @Config annotated constructor parameters
-
+* The reststop-cxf-plugin is now split into reststop-cxf-plugin and the new reststop-cxf-deploy-plugin which does endpoint deployment. If you are using reststop-cxf-plugin, you need to add reststop-cxf-deploy-plugin
+* The reststop-jersey-plugin is now split into reststop-jersey-plugin and the new reststop-jersey-deploy-plugin which does application deployment. If you are using reststop-jersey-plugin, you need to add reststop-jersey-deploy-plugin
 
 
 Plugin using V2 API
