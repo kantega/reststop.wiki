@@ -17,7 +17,7 @@ When upgrading you plugins you need to be aware of the following changes:
 
 * The interface ReststopPlugin and the class DefaultReststopPlugin have been removed
 * Uses of DefaultReststopPlugin.addServletFilter(..) to expose a Filter should be replaced by an @Export'ed field of type Filter
-* The Reststop interface methods createServletFilter, createFilter, createServletConfig, createFilterConfig and newFilterChain should be replaced with similar methods found in new interface ServletBuilder.
+* The Reststop interface methods createServletFilter, createFilter, createServletConfig, createFilterConfig and newFilterChain should be replaced with similar methods found in new interface ServletBuilder. The hello-world integration test has an [example ](https://github.com/kantega/reststop/blob/master/integration-tests/hello-world/src/main/java/org/kantega/reststop/helloworld/view/IndexPagePlugin.java) of using ServletBuilder.
 * DefaultReststopPlugin.addPluginListener should be replaced with an @Export of fields of type PluginListener.
 * The remaining methods non-servlet related methods from Reststop were only used by the development plugin of Reststop have been folded into core. 
 * Any @Config annotated fields must be replaced with @Config annotated constructor parameters
