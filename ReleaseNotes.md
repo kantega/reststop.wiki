@@ -10,7 +10,7 @@
 * Transitive dependencies pulled in through a provided dependency are now not put on the runtime class path.
 * New Maven goal reststop:conf-doc validates and documents your configuration
 * Class loader construction order is now calculated independently of class loader startup order, reducing the chance of circular startup order problems.
-* PluginExport<T> now correctly results in an import of T, not PluginExport<T> 
+* PluginExport&lt;T&gt; now correctly results in an import of T, not of PluginExport&lt;T&gt; 
 
 2.0
 * See [Migrating to Reststop 2](Migrating to Reststop 2)
