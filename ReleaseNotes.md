@@ -1,3 +1,17 @@
+2.1
+* reststop:start/run can now start on a random port by setting <port> to 0. Actual port used is written to target/test-classes/reststopPort.txt
+* Jetty's service script now defaults to setting JETTY_USER to the application name user
+* Jetty's service script now creates /var/log/app name
+* reststop:list can now be configured with <containerDependencies> to be added to the container's classpath
+* reststop:scan-plugins has been removed in favour of generating metadata files from the annotation-processor. All plugins now need to have reststop-annotation-processor on the compilation classpath.
+* @Plugin annotation processor now writes names of constructor parameter names to a metadata file, removing the need to configure javac compilers with -parameters which was needed to support parameter names in Java reflection.
+* Reststop's DelegateClassLoader now sees classes from the delegates entire parent chain.
+* @Config values are now interpolated with system properties. (Try using ${reststopPort} for integration tests)
+* Transitive dependencies pulled in through a provided dependency are now not put on the runtime class path.
+* New Maven goal reststop:conf-doc validates and documents your configuration
+* Class loader construction order is now calculated independently of class loader startup order, reducing the chance of circular startup order problems.
+* PluginExport<T> now correctly results in an import of T, not PluginExport<T> 
+
 2.0
 * See [Migrating to Reststop 2](Migrating to Reststop 2)
 
