@@ -3,7 +3,16 @@
 * Jetty's service script now defaults to setting JETTY_USER to the application name user
 * Jetty's service script now creates /var/log/appname
 * reststop:dist can now be configured with &lt;containerDependencies&gt; to be added to the container's classpath
-* reststop:scan-plugins has been removed in favour of generating metadata files from the annotation-processor. All plugins now need to have reststop-annotation-processor on the compilation classpath.
+* reststop:scan-plugins has been removed in favour of generating metadata files from the annotation-processor. All plugins now need to have reststop-annotation-processor on the compilation classpath:
+
+```maven
+    <dependency>
+        <groupId>org.kantega.reststop</groupId>
+        <artifactId>reststop-annotation-processor</artifactId>
+        <version>${reststop.version}</version>
+        <scope>provided</scope>
+    </dependency>
+```
 * @Plugin annotation processor now writes names of constructor parameter names to a metadata file, removing the need to configure javac compilers with -parameters which was needed to support parameter names in Java reflection.
 * Reststop's DelegateClassLoader now sees classes from the delegates entire parent chain.
 * @Config values are now interpolated with system properties. (Try using ${reststopPort} for integration tests)
