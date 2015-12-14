@@ -1,3 +1,7 @@
+# Reststop 3.0
+* Replace Jetty Distribution with minimal, embedded Jetty
+* Or: Make it possible to run Jetty as a Reststop plugin
+
 # Reststop 2.0
 
 * Composable plugins: A single plugin can add JAX-RS, JAX-WS, Servlet or any other combination of features.
