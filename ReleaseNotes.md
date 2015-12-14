@@ -1,3 +1,11 @@
+2.2
+* Development: More robust reloading of affected plugins
+* RpmBuilder is now more configurable
+* Metrics: HealcheckRegistry moved out of -servlets to match MetricRegistry.
+* Bugfix: Interpolation of system properties now check for null (non-required) values
+* Upgraded Jetty to 9.3.6
+* @Plugin annotation-processor now writes .config-param files for each plugin class. These are picked up for analysis by :con-doc.
+
 2.1
 * reststop:start/run can now start on a random port by setting <port> to 0. Actual port used is written to target/test-classes/reststopPort.txt
 * Jetty's service script now defaults to setting JETTY_USER to the application name user
