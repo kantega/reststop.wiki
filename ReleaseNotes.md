@@ -1,3 +1,7 @@
+2.3
+* Servlet initialiser now moved into reststop-servlet. This needs to be added to any war poms.
+* reststop-bootstrap added. Supports running Reststop containerless (with Jetty as a Reststop plugin) 
+
 2.2
 * Development: More robust reloading of affected plugins
 * RpmBuilder is now more configurable
