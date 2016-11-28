@@ -1,6 +1,14 @@
 # Reststop 3.0
-* Replace Jetty Distribution with minimal, embedded Jetty
-* Or: Make it possible to run Jetty as a Reststop plugin
+* Plugins can start in classloader-independent order
+* Core is rewritten, no longer depends on Jexmec
+* Redeploy with robust, transitive effect calculation in core
+* Remove redundant state tracking in reststop-development-plugin
+* Restart plugins on configuration change
+* Live-deploy new plugins without restart
+* Detect changes to pom.xml and redeploy plugins with updated dependencies  
+
+# Reststop 2.x
+* Make it possible to run Jetty as a Reststop plugin (reststop-bootstrap)
 
 # Reststop 2.0
 
