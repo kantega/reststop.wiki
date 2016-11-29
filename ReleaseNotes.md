@@ -1,4 +1,4 @@
-=3.0
+= 3.0
 
 API changes:
 * PluginListener has been removed
