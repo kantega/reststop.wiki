@@ -1,8 +1,15 @@
 3.0
+API changes:
 * PluginListener has been removed
 * AssetFilter has been pulled out into reststop-assets-filter (not included by default)
 * reststop-cxf-deploy-plugin has been removed, CxfDeployPlugin folded into reststop-cxf-plugin
 * reststop-jersey-deploy-plugin has been removed, JerseyDeployPlugin folded into reststop-cxf-plugin
+* PluginClassLoader.getClassLoaders() now returns Collection<PluginClassLoader>
+
+New features:
+* development-plugin can now redeploy plugins when used config properties change
+* development-plugin can now redeploy plugins when Maven pom.xml changes
+* reststop-maven-plugin:deploy can now live-deploy a new Reststop-plugin
 
 
 2.3
