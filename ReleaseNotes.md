@@ -1,4 +1,5 @@
 3.0
+
 API changes:
 * PluginListener has been removed
 * AssetFilter has been pulled out into reststop-assets-filter (not included by default)
