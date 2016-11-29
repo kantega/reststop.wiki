@@ -1,3 +1,10 @@
+3.0
+* PluginListener has been removed
+* AssetFilter has been pulled out into reststop-assets-filter (not included by default)
+* reststop-cxf-deploy-plugin has been removed, CxfDeployPlugin folded into reststop-cxf-plugin
+* reststop-jersey-deploy-plugin has been removed, JerseyDeployPlugin folded into reststop-cxf-plugin
+
+
 2.3
 * Servlet initialiser now moved into reststop-servlet. This needs to be added to any war poms.
 * reststop-bootstrap added. Supports running Reststop containerless (with Jetty as a Reststop plugin) 
