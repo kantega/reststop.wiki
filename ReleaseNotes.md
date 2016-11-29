@@ -1,4 +1,4 @@
-= 3.0
+# 3.0
 
 API changes:
 * PluginListener has been removed
@@ -13,11 +13,11 @@ New features:
 * reststop-maven-plugin:deploy can now live-deploy a new Reststop-plugin
 
 
-=2.3
+#2.3
 * Servlet initialiser now moved into reststop-servlet. This needs to be added to any war poms.
 * reststop-bootstrap added. Supports running Reststop containerless (with Jetty as a Reststop plugin) 
 
-=2.2
+#2.2
 * Development: More robust reloading of affected plugins
 * RpmBuilder is now more configurable
 * Metrics: HealcheckRegistry moved out of -servlets to match MetricRegistry.
@@ -25,7 +25,7 @@ New features:
 * Upgraded Jetty to 9.3.6
 * @Plugin annotation-processor now writes .config-param files for each plugin class. These are picked up for analysis by :con-doc.
 
-=2.1
+#2.1
 * reststop:start/run can now start on a random port by setting <port> to 0. Actual port used is written to target/test-classes/reststopPort.txt
 * Jetty's service script now defaults to setting JETTY_USER to the application name user
 * Jetty's service script now creates /var/log/appname
@@ -48,16 +48,16 @@ New features:
 * Class loader construction order is now calculated independently of class loader startup order, reducing the chance of circular startup order problems.
 * PluginExport&lt;T&gt; now correctly results in an import of T, not of PluginExport&lt;T&gt; 
 
-=2.0
+#2.0
 * See [Migrating to Reststop 2](Migrating to Reststop 2)
 
-=1.13
+#1.13
 * Maven plugin: Support reading RPM version and release number from properties when creating an RPM distro
 * Maven plugin now has two plugin lists, <plugins> and <basePlugins>. Allows having a common list of plugins in a parent pom.xml
 * Support for injection of Collection<T> with all available services of type T
 * Support for exporting a Collection<T>
 
-=1.12
+#1.12
 * Added Maven 3.3.1+ support for maven plugin [#7](../issues/7)
 * Added ability to use system properties directly instead of init parameteres for configuration [#11](../issues/11) 
 * reststop:create adds an api plugin, which should always be used for abstractions between plugins
@@ -68,7 +68,7 @@ New features:
 * Updated Jersey to 2.17
 
  
-=1.11
+#1.11
 * reststop:create, reststop:create-plugin are functionally improved, and the generated project made more realistic
 * Circular plugin dependencies (unresolvable start orders) are now detected and reported
 * "/"-redirects for directory assets now works with both file: and jar: URL resources.
