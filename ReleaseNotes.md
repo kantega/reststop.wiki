@@ -12,6 +12,7 @@ New features:
 * development-plugin can now redeploy plugins when used config properties change
 * development-plugin can now redeploy plugins when Maven pom.xml changes
 * reststop-maven-plugin:deploy can now live-deploy a new Reststop-plugin
+* Plugins can now get Collection<PluginClassLoader> injected. Deploy of new plugin classloaders will lead to restart of the consuming plugin.
 
 
 #2.3
