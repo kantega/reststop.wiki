@@ -8,6 +8,9 @@ API changes:
 * PluginClassLoader.getClassLoaders() now returns Collection<PluginClassLoader>
 * ServletBuilder and FilterPhase has been moved out of reststop-api into the new module reststop-servlet-api. reststop-api no longer depends on servlet-api. This means Reststop can be used cleanly outside servlet/web contexts.
 
+* Changes:
+* Exported Filters are no longer looked up dynamically at runtime. Filters are now deployed by the new reststop-servlet-deploy-plugin. If you don't add this no Filters will be deployed (expect a lot of 404s)
+
 New features:
 * development-plugin can now redeploy plugins when used config properties change
 * development-plugin can now redeploy plugins when Maven pom.xml changes
