@@ -1,4 +1,4 @@
-# 3.0
+# 3.0-SNAPSHOT
 
 API changes:
 * PluginListener has been removed
@@ -6,6 +6,7 @@ API changes:
 * reststop-cxf-deploy-plugin has been removed, CxfDeployPlugin folded into reststop-cxf-plugin
 * reststop-jersey-deploy-plugin has been removed, JerseyDeployPlugin folded into reststop-cxf-plugin
 * PluginClassLoader.getClassLoaders() now returns Collection<PluginClassLoader>
+* ServletBuilder and FilterPhase has been moved out of reststop-api into the new module reststop-servlet-api. reststop-api no longer depends on servlet-api. This means Reststop can be used cleanly outside servlet/web contexts.
 
 New features:
 * development-plugin can now redeploy plugins when used config properties change
