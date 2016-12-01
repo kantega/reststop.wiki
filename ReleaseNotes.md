@@ -16,6 +16,7 @@ New features:
 * development-plugin can now redeploy plugins when Maven pom.xml changes
 * reststop-maven-plugin:deploy can now live-deploy a new Reststop-plugin
 * Plugins can now get Collection<PluginClassLoader> injected. Deploy of new plugin classloaders will lead to restart of the consuming plugin.
+* AssetFilter now sets Content-Length, and handles Last-Modified/If-Modified-Since
 
 
 #2.3
