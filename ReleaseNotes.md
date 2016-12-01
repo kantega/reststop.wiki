@@ -1,4 +1,4 @@
-# 3.0-SNAPSHOT
+# 3.0rc1
 
 API changes:
 * PluginListener has been removed
