@@ -1,3 +1,8 @@
+# 3.0rc2
+* Bugfix: Plugin annotation processing fails with IndexOutOfBoundsException for non-existing types
+* Developer plugin: Fixed file descriptor leak when compiling Java source files
+* Minor tweaks to allow building/running on Java 9
+
 # 3.0rc1
 
 API changes:
