@@ -1,4 +1,4 @@
-# 3.0rc4
+# 3.0rc3
 * Bugfix: Plugin annotation processing fails with IndexOutOfBoundsException for non-existing types in @Export fields
 
 # 3.0rc2
