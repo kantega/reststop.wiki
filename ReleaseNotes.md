@@ -1,3 +1,20 @@
+# 3.5
+* Make WebSocket endpoints re-deployable
+
+# 3.4
+Nuked
+
+# 3.3
+* Fixed problem where standardfilemanager did contain state and was reused between compilations
+
+# 3.2
+* Enable JSR365 WebSocket API
+# 3.1
+* reststop-jetty-plugin: Sessions enabled by default
+
+# 3.0
+Se 3.0rcX
+
 # 3.0rc3
 * Bugfix: Plugin annotation processing fails with IndexOutOfBoundsException for non-existing types in @Export fields
 
