@@ -1,6 +1,6 @@
 # 3.5
 * Make WebSocket endpoints re-deployable
-
+* Jetty-plugin supports config `jettyEnableXForwarded`, enabling `X-Forwarded`-handling
 # 3.4
 Nuked
 
