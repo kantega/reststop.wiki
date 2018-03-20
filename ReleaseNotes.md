@@ -1,5 +1,8 @@
+# 3.7
+* Interpolate environment variables in config values
+* Fixed faulty error message when a plugin is dependent on itself
 # 3.6
-* Make sure ServletContextCustomizers are run with the JettyWebsocketsPlugin's class loader as the Context Classloader.
+* Make sure ServletContextCustomizers are run with the JettyWebsocketsPlugin's class loader as the Context Classloader
 
 # 3.5
 * Make WebSocket endpoints re-deployable
