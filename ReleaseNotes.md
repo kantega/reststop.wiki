@@ -1,3 +1,6 @@
+# 3.6
+* Make sure ServletContextCustomizers are run with the JettyWebsocketsPlugin's class loader as the Context Classloader.
+
 # 3.5
 * Make WebSocket endpoints re-deployable
 * Jetty-plugin supports config `jettyEnableXForwarded`, enabling `X-Forwarded`-handling
