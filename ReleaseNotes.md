@@ -1,3 +1,7 @@
+# 3.8
+* Introducing `reststop:boot`, `reststop:boot-start`, `reststop:boot-stop`, a run configuration attempting to running in a similar configuration to a production distribution by hiding the Maven class path.
+   Migration: Move `containerDependencies` from dist-execution to the plugin configuration.
+   To stop when running in console press CTRL-D to shut down gracefully.
 # 3.7
 * Interpolate environment variables in config values
 * Fixed faulty error message when a plugin is dependent on itself
