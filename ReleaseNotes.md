@@ -1,3 +1,7 @@
+# 3.9
+* Bootstrap will now terminate (`exit -1`)if a plugin throws an exception during initialization. 
+* The conf-doc maven goal will generate example.conf if property `suppressWarnings` is set to `true`. Property defaults to `false` will cause the goal to fail on invalid `@config` property values.
+
 # 3.8
 * Introducing `reststop:boot`, `reststop:boot-start`, `reststop:boot-stop`, a run configuration attempting to running in a similar configuration to a production distribution by hiding the Maven class path.
    Migration: Move `containerDependencies` from dist-execution to the plugin configuration.
