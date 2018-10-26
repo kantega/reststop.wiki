@@ -1,3 +1,6 @@
+# 3.11
+* Updated some dependencies
+
 # 3.10
 * Bootstrap will now terminate (`exit -1`)if a plugin throws an exception during initialization. 
 * The conf-doc maven goal will generate example.conf if property `suppressWarnings` is set to `true`. Property defaults to `false` will cause the goal to fail on invalid `@config` property values.
